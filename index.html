@@ -111,7 +111,7 @@ body{background:linear-gradient(180deg,var(--bg1),var(--bg2) 55%,var(--bg3));col
       <p class="txt" id="todayTxt"></p>
       <p class="txt extra hide" id="extraTxt"></p>
       <a class="linkbtn hide" id="lastLink" href="#" target="_blank" rel="noreferrer noopener">افتحي الصفحة الكبيرة ❤️</a>
-      <button class="linkbtn yt hide" id="ytLink" type="button">🎵 اسمعي الأغنية</button>
+      <button class="linkbtn yt hide" id="ytLink" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="vertical-align:-3px"><path d="M9 17.5V5.8l10-2v11.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.6" cy="17.6" r="2.4" fill="currentColor"/><circle cx="16.6" cy="15.5" r="2.4" fill="currentColor"/></svg> اسمعي الأغنية</button>
       <br><span class="back hide" id="back">رجوع لباب النهاردة</span>
     </div>
     <div class="grid" id="grid"></div>
@@ -121,7 +121,7 @@ body{background:linear-gradient(180deg,var(--bg1),var(--bg2) 55%,var(--bg3));col
   <p class="foot">2027</p>
 </div>
 <canvas id="fx" aria-hidden="true"></canvas>
-<button class="music hide" id="music" type="button" aria-label="الموسيقى">🎵</button>
+<button class="music hide" id="music" type="button" aria-label="الموسيقى"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="vertical-align:-3px"><path d="M9 17.5V5.8l10-2v11.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.6" cy="17.6" r="2.4" fill="currentColor"/><circle cx="16.6" cy="15.5" r="2.4" fill="currentColor"/></svg></button>
 <p class="toast" id="toast"></p>
 <div class="ytbox hide" id="ytbox">
   <div class="ytcard">
@@ -345,13 +345,13 @@ function ytOpen(id, title) {
     '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
   document.getElementById('ytbox').classList.remove('hide');
   var b = document.getElementById('music');
-  b.classList.add('on'); b.textContent = '🔊';
+  b.classList.add('on'); b.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="vertical-align:-3px"><path d="M4 9.4h3.3L12 5.5v13l-4.7-3.9H4z" fill="currentColor"/><path d="M15.4 8.7a4.6 4.6 0 0 1 0 6.6M17.9 6.2a8 8 0 0 1 0 11.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>';
 }
 function ytClose() {
   document.getElementById('ytframe').innerHTML = '';
   document.getElementById('ytbox').classList.add('hide');
   var b = document.getElementById('music');
-  b.classList.remove('on'); b.textContent = '🎵';
+  b.classList.remove('on'); b.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" style="vertical-align:-3px"><path d="M9 17.5V5.8l10-2v11.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.6" cy="17.6" r="2.4" fill="currentColor"/><circle cx="16.6" cy="15.5" r="2.4" fill="currentColor"/></svg>';
 }
 function musicTap() {
   var box = document.getElementById('ytbox');
